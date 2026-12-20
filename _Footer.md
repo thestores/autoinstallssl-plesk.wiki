@@ -1,0 +1,1 @@
+AutoInstall SSL for Plesk - documentation for version 4.0.x. [Quick Start](Quick-Start) | [Updating from 3.x](Updating-from-3.x) | [Troubleshooting](Troubleshooting) | [Releases](https://github.com/thestores/autoinstallssl-plesk/releases)

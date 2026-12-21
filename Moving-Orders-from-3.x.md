@@ -16,7 +16,7 @@ Customers are not asked for anything. When a step does not work out, **nothing i
 
 ## How fast it goes
 
-- The background job moves a few orders every ten minutes.
+- The background job moves a few orders every five minutes.
 - **Move all that are ready** moves up to 15 orders at once; **Move this order** moves one.
 - An order that was refused is tried again once a day.
 - An order whose replacement 3.x was still waiting for is looked at every hour.

@@ -32,7 +32,7 @@ Plesk shows the **Upload Extension** button only when uploads are switched on in
 
 - Adds **AutoInstall SSL** to the left menu of the administrator, of resellers and of customers, and a button to every website.
 - Adds the service plan permission **AutoInstall SSL (certificates by token)**, on by default. See [Access and Permissions](Access-and-Permissions).
-- Adds two tasks to Plesk's scheduler: the background job (every ten minutes) and the daily look for a new version.
+- Adds two tasks to Plesk's scheduler: the background job (every five minutes) and the daily look for a new version.
 - Creates its data folder. See [Files and Commands](Files-and-Commands).
 
 It changes no website and no certificate.

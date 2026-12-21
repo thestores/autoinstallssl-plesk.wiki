@@ -20,6 +20,6 @@
 | **HSTS** | A setting that makes browsers open the website over HTTPS only. See [HTTPS Redirect and HSTS](HTTPS-Redirect-and-HSTS). |
 | **Service plan permission** | A switch in a Plesk service plan or subscription. The extension adds one: "AutoInstall SSL (certificates by token)". |
 | **Additional user** | An extra login a customer created in Plesk. Additional users cannot open the extension. |
-| **Background job** | The extension's task in Plesk's scheduler, every ten minutes. |
+| **Background job** | The extension's task in Plesk's scheduler, every five minutes. |
 | **Trace ID** | A code attached to every call to the certificate service. Support can look a call up by it. |
 | **Test mode** | Tokens are checked against the sellers' test environment; certificates are not trusted by browsers. |

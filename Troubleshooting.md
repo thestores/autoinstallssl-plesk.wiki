@@ -52,7 +52,7 @@ See [Domain Validation](Domain-Validation).
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| **Ready to install** for more than ten minutes | The background job is not running. | See above. |
+| **Ready to install** for more than five minutes | The background job is not running. | See above. |
 | **Not in use** | The website uses another valid certificate. | Leave it, or put ours back on its page. |
 | The certificate is replaced again by Plesk | SSL It!'s "Keep websites secured" is on. | Switch it off for the subscription if our certificate should stay. |
 | **Needs your decision** | The certificate was replaced somewhere else, or the list was restored on another server. | Open the page and choose. See [Backups and Server Moves](Backups-and-Server-Moves). |

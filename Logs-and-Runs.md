@@ -34,7 +34,7 @@ The latest background runs, newest first, in UTC.
 
 | Line | Meaning |
 |------|---------|
-| "5 customers with certificates, 5 checked, 0 failed, 3 s" | An ordinary run, every ten minutes. |
+| "5 customers with certificates, 5 checked, 0 failed, 3 s" | An ordinary run, every five minutes. |
 | "... checked on the administrator's request" | You chose **Check this customer now**. |
 | "Moved from 3.x: ..." | An order of the earlier version was moved. See [Moving Orders from 3.x](Moving-Orders-from-3.x). |
 | A number of failed customers above 0 | Open **Logs** with **Only problems** for that customer. |

@@ -12,7 +12,7 @@ Check these points before you install: it takes two minutes.
 | Operating system | Linux or Windows | Any system Plesk Obsidian supports. See [Compatibility](Compatibility) for what was tested. |
 | PHP of the websites | any | It does not matter. The extension never runs on a website's PHP. |
 | Outgoing HTTPS (port 443) | required | The server talks to the certificate service. |
-| Plesk's scheduler | required | It runs the background job every ten minutes and the daily look for a new version. |
+| Plesk's scheduler | required | It runs the background job every five minutes and the daily look for a new version. |
 | Outgoing HTTPS to `ggssl.com` | for updates | New versions and their signatures are downloaded from there. See [Updates](Updates). |
 | SSL It! extension | for HSTS | Needed only for the HSTS switch on the customer's page. It is bundled with Plesk. |
 | Server mail | for alerts | Alert e-mails are sent through the server's own mail system. |

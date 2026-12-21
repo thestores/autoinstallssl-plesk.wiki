@@ -45,7 +45,7 @@ A domain alias with web hosting switched on is offered as an extra name on the o
 
 | Change in Plesk | What happens |
 |-----------------|--------------|
-| A domain, subdomain or alias is **removed or renamed** | Noticed within ten minutes. A certificate whose website is gone is no longer shown as installed. |
+| A domain, subdomain or alias is **removed or renamed** | Noticed within five minutes. A certificate whose website is gone is no longer shown as installed. |
 | A domain **moves to another subscription** of the same customer | The certificate stays and keeps being replaced. |
 | A domain **goes to another customer** | The order stays in the list of the customer who added the token; the website keeps its certificate. The new owner adds a token of their own to manage it. |
 | A customer is **removed** | Their list and tokens are deleted once Plesk confirms the user is gone. |

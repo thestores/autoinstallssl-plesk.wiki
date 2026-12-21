@@ -51,7 +51,7 @@ See [Access and Permissions](Access-and-Permissions).
 
 ## The scheduled tasks
 
-The install adds two tasks to Plesk's scheduler (**Tools & Settings > Scheduled Tasks**): the background job every ten minutes, and the daily look for a new version. Do not remove them. If one is missing, install the package again: the install puts them back.
+The install adds two tasks to Plesk's scheduler (**Tools & Settings > Scheduled Tasks**): the background job every five minutes, and the daily look for a new version. Do not remove them. If one is missing, install the package again: the install puts them back.
 
 ## Plesk's own log
 

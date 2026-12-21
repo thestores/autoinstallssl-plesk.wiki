@@ -6,7 +6,7 @@ What the status of a certificate means, on the customer's list and on the overvi
 |--------|---------|-----------|
 | **Not set up** | The token is accepted. No website is chosen yet. | Open it and choose the website. |
 | **In progress** | The certificate authority is checking the request. | Usually nothing. If it lasts, open the page: it shows what is missing. An OV or EV certificate takes one to three days. See [Domain Validation](Domain-Validation). |
-| **Ready to install** | Issued, not installed yet. | Nothing. It is installed with the next run, within ten minutes. |
+| **Ready to install** | Issued, not installed yet. | Nothing. It is installed with the next run, within five minutes. |
 | **Active** | Installed and protecting the website. | Nothing. |
 | **Renew soon** | The order behind the certificate ends soon. | Get a new token and choose **Renew**. See [Renewals](Renewals). |
 | **Renewing / Replacing** | A new certificate is on its way. The website keeps the current one until then. | Nothing. |

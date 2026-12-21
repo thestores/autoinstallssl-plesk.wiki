@@ -14,7 +14,7 @@ The administrator's **AutoInstall SSL** entry opens the overview: every customer
 | **Settings** | [Settings](Settings). |
 | **Updates** | [Updates](Updates). |
 | **Move from 3.x** | Only on a server that ran 3.x. See [Moving Orders from 3.x](Moving-Orders-from-3.x). |
-| **Check all customers now** | Starts the background run at once instead of waiting for the next ten minutes. |
+| **Check all customers now** | Starts the background run at once instead of waiting for the next five minutes. |
 
 ## The counters
 

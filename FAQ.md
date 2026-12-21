@@ -37,7 +37,7 @@ Only by installing the 3.x package again. Orders that were already moved are mar
 ## Certificates
 
 **How long until the certificate is installed?**
-Usually a few minutes. The background job runs every ten minutes; validation by a DNS record at an outside provider can take longer.
+Usually a few minutes. The background job runs every five minutes; validation by a DNS record at an outside provider can take longer.
 
 **Can the customer close the page while it works?**
 Yes. Everything goes on in the background.

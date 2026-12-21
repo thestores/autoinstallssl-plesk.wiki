@@ -6,7 +6,7 @@ A customer buys a certificate, gets a **token**, and pastes it into **AutoInstal
 
 The extension works with certificate tokens of **TheSSLStore** and **GoGetSSL**, on Plesk for Linux and Plesk for Windows.
 
-**Latest version:** 4.1.0 (21 December 2026). Download `autoinstallssl_4.1.0.zip` from the [releases on GitHub](https://github.com/thestores/autoinstallssl-plesk/releases).
+**Latest version:** 4.1.1 (21 December 2026). Download `autoinstallssl_4.1.1.zip` from the [releases on GitHub](https://github.com/thestores/autoinstallssl-plesk/releases).
 **Requires:** Plesk Obsidian 18.0.53 or later ([Requirements](Requirements)).
 
 ![The customer's certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-plesk/images/customer-certificates.jpg)
@@ -25,7 +25,7 @@ The extension works with certificate tokens of **TheSSLStore** and **GoGetSSL**,
 ## What the extension takes care of
 
 - **The whole certificate journey.** The token is saved once. The extension creates the key, sends the request, proves the domain (file, DNS record or approval e-mail), installs the certificate and replaces it before it expires. See [Adding a Certificate](Adding-a-Certificate).
-- **No open browser needed.** A background job runs every ten minutes and carries every order on. See [How It Works](How-It-Works).
+- **No open browser needed.** A background job runs every five minutes and carries every order on. See [How It Works](How-It-Works).
 - **Website, mail and webmail.** The certificate goes on the website, and mail and webmail of the domain follow it. A wildcard also covers the subdomains one level below. See [How It Works with Plesk](How-It-Works-with-Plesk).
 - **Less support work.** Customers follow the order, download the certificate, replace it and renew it on their own. They get an e-mail before an order ends and when something is stuck. See [E-mail Alerts](E-mail-Alerts).
 - **Your brand.** Your name, logo, colour, support link and renewal link on the customer pages. See [Branding](Branding).

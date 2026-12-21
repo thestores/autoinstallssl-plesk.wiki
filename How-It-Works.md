@@ -24,7 +24,7 @@ Usually steps 3 to 5 take a few minutes. The customer can close the page: the wo
 
 ## The background job
 
-Plesk's scheduler runs the extension's job **every ten minutes**. It goes through every Plesk user who has certificates and carries each order one step on: looks at the validation, fetches an issued certificate, installs it, replaces one that is close to its end, sends an alert when something is stuck.
+Plesk's scheduler runs the extension's job **every five minutes**. It goes through every Plesk user who has certificates and carries each order one step on: looks at the validation, fetches an issued certificate, installs it, replaces one that is close to its end, sends an alert when something is stuck.
 
 The first check with the certificate authority after a proof was placed comes after five minutes, then at most once an hour: authorities block a domain that is asked about too often.
 

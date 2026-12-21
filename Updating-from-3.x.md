@@ -23,7 +23,7 @@ Install the version 4 package the usual way ([Installation](Installation)):
 - What 3.x keeps in Plesk's database (its orders with their tokens, its settings) is left as it is.
 - Version 4 starts in the mode 3.x worked in (live or test).
 - A Partner Code and API key saved in 3.x (3.7.0 or later) are taken over.
-- The background job then **moves the orders of 3.x over by itself**, a few every ten minutes.
+- The background job then **moves the orders of 3.x over by itself**, a few every five minutes.
 
 > **Watch out** Until an order is moved, nothing renews it. On a server with an older 3.x, save your API credentials in **Settings** right after the update: without them TheSSLStore orders cannot be moved.
 

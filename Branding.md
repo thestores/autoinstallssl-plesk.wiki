@@ -12,6 +12,10 @@ Set it under **AutoInstall SSL > Settings > How your customers see it**.
 | **Support page** | The help link on the customer pages and in the e-mails. |
 | **Renewal page** | The link in "the order ends soon" notes and e-mails. |
 
+A customer's certificate list with a provider's own logo and accent colour (an example brand):
+
+![Customer pages with a provider's logo and colour](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-plesk/images/branding-customer.jpg)
+
 ## The logo
 
 - PNG, JPG or WebP, up to 1 MB. No SVG.

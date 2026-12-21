@@ -2,9 +2,11 @@
 
 Every package, with its full notes, is in the [releases on GitHub](https://github.com/thestores/autoinstallssl-plesk/releases). This page sums up what matters to a hosting provider.
 
-## 4.1.1 (21 December 2026)
+## 4.1.2 (21 December 2026)
 
 - The background job runs **every 5 minutes** instead of every 10, so a certificate is installed sooner after it is issued. A certificate that is issued and installed is still looked at once a day. The update changes the schedule by itself.
+- Moving orders from 3.x: only one move runs at a time on the server.
+- A backup made on another server and restored into an empty list is saved together with its "from another server" mark in one step.
 
 ## 4.1.0 (21 December 2026)
 

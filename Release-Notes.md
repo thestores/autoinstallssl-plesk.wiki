@@ -2,6 +2,11 @@
 
 Every package, with its full notes, is in the [releases on GitHub](https://github.com/thestores/autoinstallssl-plesk/releases). This page sums up what matters to a hosting provider.
 
+## 4.1.0 (21 December 2026)
+
+- **GoGetSSL tokens:** the extension now knows the rules of the product behind an order: domain, organisation or extended validation, whether the main name may or must be a wildcard, and which proofs the certificate authority accepts. Until now only TheSSLStore orders had them. Existing certificates get them at their next check.
+- The same warning or error is written to a customer's [Activity](Activity) once in six hours instead of at every run.
+
 ## 4.0.2 (20 December 2026)
 
 - The lowest supported Plesk is now Obsidian **18.0.53** (was 18.0.60).

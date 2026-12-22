@@ -6,7 +6,7 @@ A customer buys a certificate, gets a **token**, and pastes it into **AutoInstal
 
 The extension works with certificate tokens of **TheSSLStore** and **GoGetSSL**, on Plesk for Linux and Plesk for Windows.
 
-**Latest version:** 4.1.2 (21 December 2026). Download `autoinstallssl_4.1.2.zip` from the [releases on GitHub](https://github.com/thestores/autoinstallssl-plesk/releases).
+**Latest version:** 4.1.3 (22 December 2026). Download `autoinstallssl_4.1.3.zip` from the [releases on GitHub](https://github.com/thestores/autoinstallssl-plesk/releases).
 **Requires:** Plesk Obsidian 18.0.53 or later ([Requirements](Requirements)).
 
 ![The customer's certificate list](https://raw.githubusercontent.com/wiki/thestores/autoinstallssl-plesk/images/customer-certificates.jpg)

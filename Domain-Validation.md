@@ -14,6 +14,10 @@ Before a certificate is issued, the certificate authority checks that the domain
 
 Left to itself, the extension picks the way that works. A **wildcard** name is always proven by a DNS record.
 
+## When is a file not placed?
+
+On some servers Plesk shows the validation folder of **every** website from one server folder (this comes with Plesk's Sectigo extension on Linux). A file placed there for one certificate would also prove other websites on the same server. When the order names a website on this server that is not yours, the extension does not place the file and the page says which names are affected. Use a **DNS record** for that certificate.
+
 ## When is the DNS record added for me?
 
 When the domain's DNS zone is in Plesk **and** this server really answers for the domain: the public name servers of the domain are the ones of the Plesk zone. Otherwise the record is shown to you, because a record added here would never be seen by the certificate authority.

@@ -15,7 +15,8 @@ Extension code in Plesk runs as Plesk's own user for everybody, so the extension
 - every page takes the list of websites from the guard, which knows only the websites of the signed-in user;
 - a certificate, token or key of another customer cannot be opened by changing an address or a form field;
 - a reseller sees their customers in a read-only overview, without tokens, keys or downloads;
-- additional users are refused.
+- additional users are refused;
+- a validation file that would also prove another customer's website on the server is not placed. See [Domain Validation](Domain-Validation#when-is-a-file-not-placed).
 
 ## Tokens
 

@@ -2,6 +2,25 @@
 
 Every package, with its full notes, is in the [releases on GitHub](https://github.com/thestores/autoinstallssl-plesk/releases). This page sums up what matters to a hosting provider.
 
+## 4.1.3 (22 December 2026)
+
+Fixes from a full code review. **The update is recommended for every server with more than one customer.**
+
+**Security**
+
+- **Validation files:** where Plesk's Sectigo extension is active, Plesk shows the validation folder of every website from one server folder. A file is no longer put there when it would also prove a website of another customer on the same server. The customer is asked to use a DNS record instead. See [Domain Validation](Domain-Validation#when-is-a-file-not-placed).
+- Only plain `.txt` validation files with a short text are placed, and a file is only removed from the server folder while it still belongs to this order.
+- DNS validation records are checked before they are added: a CNAME only on a name that starts with `_`, and never a TXT record with a mail policy (SPF, DKIM, DMARC).
+- The administrator's own certificate list reaches the same websites in the background job as on its page.
+
+**Orders and installation**
+
+- An order or a replacement that ended without a clear answer is checked before a new try. Its private key is kept for a week, so a certificate that is issued late can still be installed.
+- An unknown order status no longer resets the validation times.
+- A long installation on many websites is not started a second time while it is still running.
+- An error with one certificate no longer stops the background job for the others.
+- Moving orders from 3.x: an unexpected error stops only that order, and what was added for it is taken back.
+
 ## 4.1.2 (21 December 2026)
 
 - The background job runs **every 5 minutes** instead of every 10, so a certificate is installed sooner after it is issued. A certificate that is issued and installed is still looked at once a day. The update changes the schedule by itself.

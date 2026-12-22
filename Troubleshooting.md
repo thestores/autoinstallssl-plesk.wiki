@@ -40,6 +40,7 @@ Find what you see, read the likely cause, apply the fix. Most problems come down
 | Symptom | Cause | Fix |
 |---------|-------|-----|
 | Stays **In progress** with a file proof | The domain points to another server, or a proxy or firewall hides the file. | Point the domain here, or change the name to a DNS record on the certificate's page. |
+| "This file would also prove ... on this server" | The order names a website of another customer, and the server shows validation files on every website. | Use a DNS record for this certificate. See [Domain Validation](Domain-Validation#when-is-a-file-not-placed). |
 | The DNS record is shown instead of added | The DNS of the domain is not answered by this server. | Add the record at the DNS provider and choose **Check again**. |
 | An approval e-mail arrived nobody asked for | A DNS record was not confirmed in time and was changed to an e-mail. | Approve it, or raise the times in [Settings](Settings). |
 | "The CAA record allows only ..." | The domain's CAA record does not name the certificate authority. | Add the authority or remove the record. |
